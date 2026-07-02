@@ -1,109 +1,99 @@
-# Hi, I'm Amanda 👋
+<h1 align="center">Hi there 👋, I'm Amanda Binu</h1>
+<h3 align="center">
+Product Manager • Technical Builder • AI Enthusiast
+</h3>
 
-### Product Manager • Technical Builder • Problem Solver
-
-I'm a Product Manager with a technical background passionate about building products that solve real customer problems. My experience spans AI, SaaS, fintech, healthcare technology, and developer-focused products, where I've led initiatives from discovery and strategy through launch.
-
-I enjoy working at the intersection of product, engineering, and design—translating ambiguous ideas into scalable, user-centered solutions.
-
----
-
-## 🚀 What I'm Working On
-
-- 🤖 Building AI-powered and workflow automation products
-- 📈 Exploring LLM applications in enterprise software
-- 💡 Creating product case studies and side projects
-- 📚 Continuously improving my technical product management skills
+<p align="center">
+Building products at the intersection of technology, design, and business.
+</p>
 
 ---
 
-## 💡 Areas of Interest
+## 👩🏻‍💻 About Me
 
-- Artificial Intelligence
-- Product Strategy
-- Developer Tools
-- Enterprise SaaS
-- FinTech
-- Healthcare Technology
-- Platform Products
-- Workflow Automation
-- Human-Centered Design
+- 🎓 B.S. in Information Technology & Informatics from the University of Michigan
+- 💼 Product Manager with experience across AI, FinTech, Healthcare, and SaaS
+- 🚀 Passionate about taking products from **0 → 1**
+- 🤝 Love collaborating with engineers, designers, and customers
+- 📈 Interested in Product Strategy, AI, Enterprise Software, and Developer Platforms
+- 🌱 Currently learning more about distributed systems, cloud architecture, and product analytics
 
 ---
 
-## 🛠️ Tech & Product Toolkit
+## 🛠 Tech Stack
 
 ### Product
+
+![Product](https://skillicons.dev/icons?i=figma,notion)
 
 - Product Strategy
 - Product Roadmapping
 - User Research
-- Requirements Gathering
 - Agile / Scrum
 - Feature Prioritization
+- Requirements Gathering
 - Wireframing
 - UX Design
-- Go-to-Market Strategy
 
-### Technical
+### Development
 
-- Python
-- SQL
-- JavaScript
-- Git & GitHub
-- REST APIs
-- Prompt Engineering
-- Retrieval-Augmented Generation (RAG)
-- Cloud Applications
+<p>
+<img src="https://skillicons.dev/icons?i=python,javascript,html,css,git,github,vscode" />
+</p>
 
 ### Tools
 
-- Figma
+<p>
+<img src="https://skillicons.dev/icons?i=firebase,postgres,aws" />
+</p>
+
 - Jira
-- Notion
 - Postman
 - Tableau
-- Google Analytics
-- Firebase
+- SQL
+- REST APIs
+- Prompt Engineering
+- RAG
 
 ---
 
-## 📂 Featured Projects
+## 🚀 Featured Projects
 
 ### 🎓 AI Visa Interview Simulator
-
-An AI-powered interview platform that helps international students prepare for F-1 visa interviews using speech recognition, retrieval-augmented generation (RAG), and personalized feedback.
+An AI-powered interview platform that helps international students prepare for F-1 visa interviews using personalized feedback, speech recognition, and retrieval-augmented generation.
 
 ### 🤝 Student-Alumni Networking Platform
-
-Designed and launched a networking platform connecting students with alumni for mentorship, career guidance, and professional networking.
+Built a platform connecting students and alumni through mentorship, networking, and career opportunities.
 
 ### 🏥 Healthcare Software
-
-Worked on implementation, integrations, software configuration, testing, and requirements gathering for enterprise healthcare solutions.
+Worked on enterprise healthcare implementations involving software configuration, API integrations, testing, and requirements gathering.
 
 ### 💼 Marketplace Platform
-
-Built partner onboarding workflows and marketplace experiences integrating multiple third-party services into a unified platform.
-
----
-
-## 🌱 Currently Learning
-
-- AI Product Management
-- System Design for PMs
-- Cloud Architecture
-- Product Analytics
-- Data-Driven Decision Making
+Designed and launched marketplace workflows integrating multiple third-party partners into one unified experience.
 
 ---
 
-## 📫 Connect With Me
+## 📚 Currently Exploring
 
-- 💼 **LinkedIn:** https://linkedin.com/in/amandabinu
-- 🌐 **Portfolio:** https://your-portfolio.com
-- 📧 **Email:** your.email@example.com
+- 🤖 AI Product Management
+- ☁️ Cloud Computing
+- 📊 Product Analytics
+- 🧩 System Design
+- ⚡ Developer Platforms
 
 ---
 
-> *"Great products are built by deeply understanding people, thoughtfully solving problems, and continuously learning from every iteration."*
+## 🌐 Connect with Me
+
+<p align="left">
+<a href="https://linkedin.com/in/amandabinu">
+<img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://skillicons.dev/icons?i=github" />
+</a>
+</p>
+
+---
+
+> *"Great products aren't built by accident—they're built through curiosity, collaboration, and continuous iteration."*
